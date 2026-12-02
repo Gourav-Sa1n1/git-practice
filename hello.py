@@ -1,2 +1,2 @@
-print("Hello! I am learning Git.")
-print("I want to contribute to open source!")
+print("Learning Git branches!")
+print("This is my feature branch.")
