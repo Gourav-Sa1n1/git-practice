@@ -1,1 +1,2 @@
-print("hello i am usng git.")
+print("Hello! I am learning Git.")
+print("I want to contribute to open source!")
